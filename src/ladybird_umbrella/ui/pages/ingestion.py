@@ -73,6 +73,10 @@ def _build_ingestion_screen() -> None:
                     _show_error(error_panel, exc)
                     return
 
+                if record is None:
+                    ui.notify("Failed to load dataset.", type="negative")
+                    return
+
                 _show_schema(schema_panel, record)
                 _show_shape(shape_panel, record)
                 ui.notify(f"Loaded '{record.name}'.", type="positive")
