@@ -1,2 +1,2 @@
 # ladybird-umbrella
-Predictive modelling gui
+Predictive modelling gui prototype.
